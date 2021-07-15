@@ -1,0 +1,2 @@
+Just change the URL of your Browser Home Page to "https://pavich7.github.io/Open-P-Browser-Web/" \
+[Click here](https://support.microsoft.com/en-us/microsoft-edge/change-your-browser-home-page-a531e1b8-ed54-d057-0262-cc5983a065c6) for guide how to change your home page.
