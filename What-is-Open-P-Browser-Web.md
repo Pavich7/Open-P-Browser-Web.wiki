@@ -1,0 +1,1 @@
+Open P Browser Web is open-source version of P Browser Default Home Page.
